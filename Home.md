@@ -17,6 +17,14 @@ Our focus is explainability: follow amplitudes, phases, interference and entangl
 - [Classical vs Quantum Comparisons](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Classical-vs-Quantum-Comparisons)
 - [Contributing](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Contributing)
 
+## Practical walkthroughs
+
+- [QML Walkthrough](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/QML-Walkthrough)
+- [QGAN Walkthrough](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/QGAN-Walkthrough)
+- [Chemistry Walkthrough](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Chemistry-Walkthrough)
+- [NLP Walkthrough](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/NLP-Walkthrough)
+- [Quantum Walk Walkthrough](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Quantum-Walk-Walkthrough)
+
 ## Choose the right version
 
 As of 25 October 2026, the published stable package is **1.3.0**. The main branch also contains newer circuit-intervention comparisons and NLP helpers. Those additions require a development checkout and are not included in the published 1.3.0 wheel. Installing from main still reports 1.3.0 until a subsequent version bump; check the required API and imported package path as well as the version.
