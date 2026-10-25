@@ -12,6 +12,14 @@
 - [Classical vs Quantum Comparisons](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Classical-vs-Quantum-Comparisons)
 - [Contributing](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Contributing)
 
+### Practical walkthroughs
+
+- [QML Walkthrough](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/QML-Walkthrough)
+- [QGAN Walkthrough](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/QGAN-Walkthrough)
+- [Chemistry Walkthrough](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Chemistry-Walkthrough)
+- [NLP Walkthrough](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/NLP-Walkthrough)
+- [Quantum Walk Walkthrough](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Quantum-Walk-Walkthrough)
+
 ### Guides in the repository
 
 - [Notebooks](https://github.com/Inn0m1n4te030/NexQus-SDK/blob/main/notebooks/README.md)
