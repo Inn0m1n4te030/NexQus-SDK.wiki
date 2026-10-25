@@ -10,6 +10,13 @@ Our focus is explainability: follow amplitudes, phases, interference and entangl
 2. [Your First Circuit](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Your-First-Circuit): prepare a Bell state, measure it and open an explanation.
 3. [Troubleshooting](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Troubleshooting): fix environment, notebook, GPU and example-command problems.
 
+## Learn, experiment and contribute
+
+- [Understanding Quantum Circuits](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Understanding-Quantum-Circuits)
+- [Learning and Applications](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Learning-and-Applications)
+- [Classical vs Quantum Comparisons](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Classical-vs-Quantum-Comparisons)
+- [Contributing](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Contributing)
+
 ## Choose the right version
 
 As of 25 October 2026, the published stable package is **1.3.0**. The main branch also contains newer circuit-intervention comparisons and NLP helpers. Those additions require a development checkout and are not included in the published 1.3.0 wheel. Installing from main still reports 1.3.0 until a subsequent version bump; check the required API and imported package path as well as the version.
