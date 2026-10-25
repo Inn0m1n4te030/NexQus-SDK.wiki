@@ -5,6 +5,13 @@
 - [Your First Circuit](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Your-First-Circuit)
 - [Troubleshooting](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Troubleshooting)
 
+### Learn and contribute
+
+- [Understanding Quantum Circuits](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Understanding-Quantum-Circuits)
+- [Learning and Applications](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Learning-and-Applications)
+- [Classical vs Quantum Comparisons](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Classical-vs-Quantum-Comparisons)
+- [Contributing](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Contributing)
+
 ### Guides in the repository
 
 - [Notebooks](https://github.com/Inn0m1n4te030/NexQus-SDK/blob/main/notebooks/README.md)
