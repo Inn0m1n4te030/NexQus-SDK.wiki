@@ -6,9 +6,9 @@ Our focus is explainability: follow amplitudes, phases, interference and entangl
 
 ## Start here
 
-1. [Installation](Installation): choose a released package or the development checkout.
-2. [Your First Circuit](Your-First-Circuit): prepare a Bell state, measure it and open an explanation.
-3. [Troubleshooting](Troubleshooting): fix environment, notebook, GPU and example-command problems.
+1. [Installation](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Installation): choose a released package or the development checkout.
+2. [Your First Circuit](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Your-First-Circuit): prepare a Bell state, measure it and open an explanation.
+3. [Troubleshooting](https://github.com/Inn0m1n4te030/NexQus-SDK/wiki/Troubleshooting): fix environment, notebook, GPU and example-command problems.
 
 ## Choose the right version
 
